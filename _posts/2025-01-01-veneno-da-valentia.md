@@ -11,18 +11,20 @@ tags: português
 se aqui tenho um título de uma obra
 <br>que começa ao certo, não sei onde
 <br>talvez em terras distantes povoadas 
-<br>por paisagens inquietantes 
+<br>por paisagens inquietantes
 <br>assustadoramente embrenhadas de mim
 <br>
 <br>se então contra mata me adentro
 <br>em busca de uma verdade imanente
 <br>ignorante de que as forças são centrífugas
-<br>e me arremessam atravessam camadas [ passadas 
-<br>onde a realidade não era [ pressuposta
+<br>e me arremessam atravessam camadas 
+<br>passadas, onde a realidade não era
+<br>&emsp; ( pressuposta )
 <br>
 <br>e se agora reconheço o lento derramamento 
 <br>da toxina sufocante 
-<br>permeando [ minha fissura ] passos paralisantes
+<br>permeando ( minha fissura ) 
+<br>entre passos paralisantes
 <br>e o peso que a imposição da <b>ponte</b> 
 <br>subitamente descarregava em mim
 <br>
@@ -34,7 +36,8 @@ se aqui tenho um título de uma obra
 <br>lágrimas suspensas 
 <br>banham, sutilmente
 <br>o movimento
-<br>levado pelo desespero da vida [ sem ela:
+<br>levado pelo desespero da vida
+<br>sem ela:
 <br>cretina valentia
 <br>
 <br>*
@@ -45,7 +48,7 @@ se aqui tenho um título de uma obra
 <br>de convulsivos estremecimentos
 <br>quando sussurros reverenciam 
 <br>aquele momento
-<br>[ enterrado em mim
+<br>&emsp; ( enterrado em mim )
 <br>
 <br>então uma vez mais me ponho a refletir
 <br>recurso de covardia ou veneno da valentia?
