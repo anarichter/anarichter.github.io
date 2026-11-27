@@ -17,14 +17,12 @@ se aqui tenho um título de uma obra
 <br>se então contra mata me adentro
 <br>em busca de uma verdade imanente
 <br>ignorante de que as forças são centrífugas
-<br>e me arremessam atravessam camadas 
-<br>passadas, onde a realidade não era
-<br>&emsp; ( pressuposta )
+<br>e me arremessam atravessam camadas [ passadas
+<br>onde a realidade não era [ pressuposta
 <br>
 <br>e se agora reconheço o lento derramamento 
 <br>da toxina sufocante 
-<br>permeando ( minha fissura ) 
-<br>entre passos paralisantes
+<br>permeando (minha fissura) passos paralisantes
 <br>e o peso que a imposição da <b>ponte</b> 
 <br>subitamente descarregava em mim
 <br>
@@ -40,15 +38,15 @@ se aqui tenho um título de uma obra
 <br>sem ela:
 <br>cretina valentia
 <br>
-<br>*
+<br>**
 <br>
 <br>se sei que a distância 
-<br> se percorre com esquecimento 
-<br>em meio a fragmentos 
-<br>de convulsivos estremecimentos
-<br>quando sussurros reverenciam 
-<br>aquele momento
-<br>&emsp; ( enterrado em mim )
+<br>&emsp;se percorre com esquecimento 
+<br>&emsp;&emsp;em meio a fragmentos 
+<br>&emsp;&emsp;&emsp;de convulsivos estremecimentos
+<br>&emsp;&emsp;&emsp;&emsp;quando sussurros reverenciam 
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;aquele momento 
+<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[ enterrado em mim
 <br>
 <br>então uma vez mais me ponho a refletir
 <br>recurso de covardia ou veneno da valentia?
