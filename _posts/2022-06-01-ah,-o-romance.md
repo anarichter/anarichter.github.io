@@ -135,28 +135,26 @@ dança
 <br>
 
 <hr>
-o dia e a noite 
-<br> convidam a dançar
+o dia e a noite convidam a dançar
 <br> mas os ponteiros do relógio são espectadores
-<br> invisíveis; presentes (categóricos ou dissimulados)
+<br> invisíveis; presentes 
+<br> ( categóricos ou dissimulados )
 <br> e há um fascínio, desejo de controlar
 <br> mas à espreita – sorrateira
 <br> é a passagem infinita que conduz
 <br> feito água e ar, as mãos não podem agarrar
-<br> fechar os olhos e correr – para nunca alcançar
-<br> fechar os olhos para esquecer – e nunca para trás deixar
+<br> ( fechar os olhos e correr... para nunca alcançar
+<br> fechar os olhos para esquecer... e nunca para trás deixar )
 <br> mas nesse ciclo manifesto, 
 <br> aparentemente certo
 <br> há um elemento que escapa
-<br> e delicadamente faz o tempo 
-<br> [ titubear:
+<br> e delicadamente faz o tempo titubear:
 <br> perceber-se diante de alguém,
-<br> um <b>encontro</b> sem aviso <!-- (ao lado se descobre abrigo) -->
-<br> (sorriso instintivo: ao lado se descobre abrigo)
-<br> – dois pares de braços em um enlace
+<br> um encontro sem aviso <!-- (sorriso instintivo: ao lado se descobre abrigo) -->
+<br> <i>( dois pares de braços em um enlace
 <br> mergulho nos olhos que te encaram
 <br> conversa calada pela lua iluminada
-<br> paradoxo não resolvido, resolvido –
+<br> paradoxo não resolvido, resolvido )</i>
 <br> e nesta fração de segundo eterna
 <br> o cônscio instante hipnotizante:
 <br> momentos de uma nova dança
