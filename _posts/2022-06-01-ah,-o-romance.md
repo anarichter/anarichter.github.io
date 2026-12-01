@@ -14,11 +14,11 @@ lado a lado
 <br> braços que se tocam
 <br> que tocam
 <br> toque que arrepia
-<br> a pele – eriça
+<br> a pele, eriça
 <br> os pelos
 <br> braços que se tocam
 <br> e tocam
-<br> o coração – na boca
+<br> o coração, na boca
 <br> derrete
 <br>
 <br>
@@ -49,15 +49,18 @@ descompassado
 <hr>
 sonho contigo – 
 <br> fixando o meu olhar
-<br> pela janela, a imaginação se perde
+<br> pela janela
+<br> a imaginação se perde
 <br> e dois caminhos se cruzam
 <br> [ reconheço a sua presença, você a minha ]
 <br> pousando o meu olhar
-<br> no seu, as cortinas se abrem
+<br> no seu
+<br> as cortinas se abrem
 <br> e uma valsa carrega o meu sentir
 <br> [ minha mão na sua, a sua na minha ]
 <br> encerrando o meu olhar
-<br> em sonhos, cenários se desenham
+<br> em sonhos
+<br> cenários se desenham
 <br> e uma noite estrelada anuncia:
 <br> [ eu com você, você comigo ]
 <br> a gente flutua
@@ -132,24 +135,25 @@ dança
 <br>
 
 <hr>
-o dia e a noite convidam a dançar
-<br> mas os ponteiros do relógio são espectadores:
-<br> invisíveis, presentes
-<br> [ categóricos ou dissimulados ]
+o dia e a noite 
+<br> convidam a dançar
+<br> mas os ponteiros do relógio são espectadores
+<br> invisíveis; presentes (categóricos ou dissimulados)
 <br> e há um fascínio, desejo de controlar
 <br> mas à espreita – sorrateira
 <br> é a passagem infinita que conduz
-<br> feito água e ar, as mãos não podem agarrar:
+<br> feito água e ar, as mãos não podem agarrar
 <br> fechar os olhos e correr – para nunca alcançar
 <br> fechar os olhos para esquecer – e nunca para trás deixar
-<br> mas nesse ciclo manifesto,
+<br> mas nesse ciclo manifesto, 
 <br> aparentemente certo
 <br> há um elemento que escapa
-<br> e delicadamente faz o tempo titubear:
-<br> perceber-se diante de alguém
-<br> <b>um encontro sem aviso</b> <!-- (ao lado se descobre abrigo) -->
-<br> [ sorriso instintivo: ao lado se descobre abrigo ]
-<br> dois pares de braços em um enlace
+<br> e delicadamente faz o tempo 
+<br> [ titubear:
+<br> perceber-se diante de alguém,
+<br> um <b>encontro</b> sem aviso <!-- (ao lado se descobre abrigo) -->
+<br> (sorriso instintivo: ao lado se descobre abrigo)
+<br> – dois pares de braços em um enlace
 <br> mergulho nos olhos que te encaram
 <br> conversa calada pela lua iluminada
 <br> paradoxo não resolvido, resolvido –
