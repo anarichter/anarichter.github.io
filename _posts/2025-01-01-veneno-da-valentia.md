@@ -46,7 +46,7 @@ se aqui tenho um título de uma obra
 <br>&emsp;&emsp;&emsp;de convulsivos estremecimentos
 <br>&emsp;&emsp;&emsp;&emsp;quando sussurros reverenciam 
 <br>&emsp;&emsp;&emsp;&emsp;&emsp;aquele momento 
-<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[ enterrado em mim
+<br>&emsp;&emsp;&emsp;&emsp;&emsp; [ enterrado em mim
 <br>
 <br>então uma vez mais me ponho a refletir
 <br>recurso de covardia ou veneno da valentia?
